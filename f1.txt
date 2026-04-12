@@ -1,0 +1,2 @@
+file to see what git diff does to staged file.
+We can add something here.

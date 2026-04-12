@@ -1,1 +1,2 @@
 File to see what git diff does to committed files.
+Something is modified here too.
